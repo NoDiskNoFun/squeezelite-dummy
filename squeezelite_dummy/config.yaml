@@ -1,0 +1,19 @@
+name: Squeezelite Dummy
+version: "1.0.0"
+slug: squeezelite_dummy
+description: Unhörbarer Squeezelite-Player (Ausgabe ins Leere) als Parkplatz für Music-Assistant-Queues
+arch:
+  - amd64
+  - aarch64
+init: false
+startup: application
+boot: auto
+host_network: true
+options:
+  player_name: Parkplatz
+  player_mac: "02:00:00:00:00:01"
+  server: ""
+schema:
+  player_name: str
+  player_mac: match(^([0-9a-fA-F]{2}:){5}[0-9a-fA-F]{2}$)
+  server: str?
