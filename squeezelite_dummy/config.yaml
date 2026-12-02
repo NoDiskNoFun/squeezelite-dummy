@@ -1,5 +1,5 @@
 name: Squeezelite Dummy
-version: "1.0.0"
+version: "1.0.1"
 slug: squeezelite_dummy
 description: Unhörbarer Squeezelite-Player (Ausgabe ins Leere) als Parkplatz für Music-Assistant-Queues
 arch:
